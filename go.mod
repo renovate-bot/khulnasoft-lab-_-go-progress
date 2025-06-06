@@ -5,7 +5,7 @@ go 1.20
 require (
 	github.com/gookit/color v1.5.4
 	github.com/hashicorp/go-multierror v1.1.1
-	github.com/sergi/go-diff v1.3.1
+	github.com/sergi/go-diff v1.4.0
 )
 
 require (
